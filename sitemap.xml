@@ -5,6 +5,7 @@
         <loc>https://fethiyekaptanbilisimteknolojileri.com.tr/</loc>
         <xhtml:link rel="alternate" hreflang="tr" href="https://fethiyekaptanbilisimteknolojileri.com.tr/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://fethiyekaptanbilisimteknolojileri.com.tr/computer-repair-fethiye.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://fethiyekaptanbilisimteknolojileri.com.tr/remont-kompyuterov-fethiye.html"/>
         <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
@@ -49,6 +50,16 @@
         <loc>https://fethiyekaptanbilisimteknolojileri.com.tr/computer-repair-fethiye.html</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://fethiyekaptanbilisimteknolojileri.com.tr/computer-repair-fethiye.html"/>
         <xhtml:link rel="alternate" hreflang="tr" href="https://fethiyekaptanbilisimteknolojileri.com.tr/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://fethiyekaptanbilisimteknolojileri.com.tr/remont-kompyuterov-fethiye.html"/>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://fethiyekaptanbilisimteknolojileri.com.tr/remont-kompyuterov-fethiye.html</loc>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://fethiyekaptanbilisimteknolojileri.com.tr/remont-kompyuterov-fethiye.html"/>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://fethiyekaptanbilisimteknolojileri.com.tr/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fethiyekaptanbilisimteknolojileri.com.tr/computer-repair-fethiye.html"/>
         <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
