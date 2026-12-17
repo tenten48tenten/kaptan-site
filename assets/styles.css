@@ -6,7 +6,7 @@ ul, ol { list-style: none; }
 a { color: inherit; text-decoration: none; }
 button, input { font-family: inherit; color: inherit; }
 button { background: transparent; cursor: pointer; }
-img { display: block; max-width: 100%; }
+img, video { display: block; max-width: 100%; }
 
 ::selection { background-color: #3b82f6; color: #ffffff; }
 
@@ -357,6 +357,7 @@ img { display: block; max-width: 100%; }
   .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .sm\:p-5 { padding: 1.25rem; }
   .sm\:p-8 { padding: 2rem; }
   .sm\:p-12 { padding: 3rem; }
   .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
