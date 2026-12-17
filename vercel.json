@@ -2,6 +2,30 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "kaptan-tech-services.vercel.app"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.fethiyekaptanbilisimteknolojileri.com.tr"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
