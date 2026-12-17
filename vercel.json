@@ -24,6 +24,28 @@
       ],
       "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path+",
       "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.fethiyekaptanbilisimteknolojileri.com.tr"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.fethiyekaptanbilisimteknolojileri.com.tr"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path+",
+      "permanent": true
     }
   ],
   "headers": [
