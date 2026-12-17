@@ -4,25 +4,47 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "kaptan-tech-services.vercel.app"
         }
       ],
-      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path*",
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "kaptan-tech-services.vercel.app"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "www.fethiyekaptanbilisimteknolojileri.com.tr"
         }
       ],
-      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path*",
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.fethiyekaptanbilisimteknolojileri.com.tr"
+        }
+      ],
+      "destination": "https://fethiyekaptanbilisimteknolojileri.com.tr/:path+",
       "permanent": true
     }
   ],
